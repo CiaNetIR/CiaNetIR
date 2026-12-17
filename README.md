@@ -124,8 +124,6 @@ A complete Telegram selfbot management panel with SaaS structure, wallet, paymen
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CiaNetIR&theme=tokyo-night&hide_border=true&bg_color=05080F&color=3DFF8F&line=39D5FF&point=FFFFFF&area=true&area_color=123B2A" alt="CiaNetIR contribution activity graph" width="100%" />
-
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=CiaNetIR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=05080F&title_color=3DFF8F&icon_color=39D5FF&text_color=E5E7EB" alt="CiaNetIR GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CiaNetIR&layout=compact&theme=tokyonight&hide_border=true&bg_color=05080F&title_color=3DFF8F&text_color=E5E7EB" alt="CiaNetIR top languages" />
 
