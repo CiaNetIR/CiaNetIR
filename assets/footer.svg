@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Made with passion in Tehran">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#064e3b"/>
+      <stop offset="0.5" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,52 C200,110 400,0 600,52 C800,104 1000,6 1200,52 L1200,130 L0,130 Z" fill="url(#wave)" opacity="0.92"/>
+  <path d="M0,66 C220,118 420,18 620,66 C820,114 1020,24 1200,66 L1200,130 L0,130 Z" fill="#030712" opacity="0.55"/>
+  <text x="600" y="104" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="5" fill="#ecfdf5">MADE WITH PASSION IN TEHRAN</text>
+</svg>
