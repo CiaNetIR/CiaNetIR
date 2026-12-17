@@ -60,7 +60,7 @@ curl -fsSL https://raw.githubusercontent.com/CiaNetIR/smart-optimize/main/instal
 <a href="https://github.com/CiaNetIR/agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CiaNetIR&repo=agent&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=34d399" alt="CiaNet Agent" /></a>
 <a href="https://github.com/CiaNetIR/pc-max"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CiaNetIR&repo=pc-max&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=34d399" alt="PC MAX" /></a>
 
-<a href="https://github.com/CiaNetIR/CiaNet.ir"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CiaNetIR&repo=CiaNet.ir&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=34d399" alt="CiaNet.ir" /></a>
+<a href="https://github.com/CiaNetIR/selfbot-panel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CiaNetIR&repo=selfbot-panel&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=34d399" alt="selfbot-panel" /></a>
 <a href="https://github.com/CiaNetIR/pc-max-web"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CiaNetIR&repo=pc-max-web&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=34d399" alt="PC MAX Web" /></a>
 
 </div>
@@ -71,7 +71,7 @@ curl -fsSL https://raw.githubusercontent.com/CiaNetIR/smart-optimize/main/instal
 | ⚡ **[smart-optimize](https://github.com/CiaNetIR/smart-optimize)** | تیونینگ تطبیقی و امن لینوکس با تشخیص خودکار سیستم و داشبورد ترمینال | Bash · Linux · systemd |
 | 🎮 **[PC MAX](https://github.com/CiaNetIR/pc-max)** | تنظیمات گرافیکی هر بازی و تیونینگ ویندوز برای گیمرها، با اسنپ‌شات و بازگشت یک‌کلیکی | Tauri 2 · React 19 · Fastify · PostgreSQL |
 | 🌐 **[PC MAX Web](https://github.com/CiaNetIR/pc-max-web)** | وب‌سایت رسمی PC MAX؛ دوزبانه فارسی/انگلیسی با RTL و API زندهٔ ریلیزها | Next.js 16 · TypeScript |
-| 💬 **[CiaNet.ir](https://github.com/CiaNetIR/CiaNet.ir)** | پنل مدیریت سلف‌بات تلگرام و سیستم SaaS کامل با کیف پول و درگاه پرداخت | Python · Telethon |
+| 💬 **[selfbot-panel](https://github.com/CiaNetIR/selfbot-panel)** | پنل مدیریت سلف‌بات تلگرام و سیستم SaaS کامل با کیف پول و درگاه پرداخت | Python · Telethon |
 
 ---
 
